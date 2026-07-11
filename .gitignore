@@ -1,0 +1,31 @@
+# Compiled Java class files
+**/*.class
+
+# Build artifacts
+*.war
+*.ear
+*.jar
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tomcat work directory
+work/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Implementation plan (internal)
+implementation_plan.md
